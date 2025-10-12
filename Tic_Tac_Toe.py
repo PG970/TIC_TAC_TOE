@@ -12,7 +12,7 @@ Green_color = '#7BC043'
 class Tic_Tac_Toe():
     # ------------------------------------------------------------------
     # Initialization Functions:
-    # ------------------------------------------------------------------
+
     def __init__(self):
         self.window = Tk()
         self.window.title('Tic-Tac-Toe')
@@ -55,7 +55,6 @@ class Tic_Tac_Toe():
     # ------------------------------------------------------------------
     # Drawing Functions:
     # The modules required to draw required game based object on canvas
-    # ------------------------------------------------------------------
 
     def draw_O(self, logical_position):
         logical_position = np.array(logical_position)
@@ -111,7 +110,6 @@ class Tic_Tac_Toe():
     # ------------------------------------------------------------------
     # Logical Functions:
     # The modules required to carry out game logic
-    # ------------------------------------------------------------------
 
     def convert_logical_to_grid_position(self, logical_position):
         logical_position = np.array(logical_position, dtype=int)
@@ -208,4 +206,5 @@ class Tic_Tac_Toe():
 
 game_instance = Tic_Tac_Toe()
 game_instance.mainloop()
+
 {"mode":"full","isActive":false}
