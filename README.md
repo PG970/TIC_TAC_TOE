@@ -1,4 +1,4 @@
-# TIC_TAC_TOE
+# TIC_TAC_TOE progect
 tic_tac_toe game using python
 
 # Tic-Tac-Toe Game in Python
